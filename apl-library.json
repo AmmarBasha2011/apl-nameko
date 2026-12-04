@@ -1,6 +1,6 @@
 {
   "name": "nameko",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "title": "مكتبة nameko للغة APL",
   "description": "خدمات مصغرة. كلمات عربية للغة APL تلف حزمة nameko.",
   "entry": "nameko_funcs.py",
