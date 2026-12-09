@@ -1,18 +1,19 @@
 {
-  "name": "nameko",
-  "version": "1.1.0",
-  "title": "مكتبة nameko للغة APL",
-  "description": "خدمات مصغرة. كلمات عربية للغة APL تلف حزمة nameko.",
-  "entry": "nameko_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "nameko"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "nameko"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-nameko"
+ "name": "nameko",
+ "version": "1.1.0",
+ "title": "مكتبة nameko للغة APL",
+ "description": "خدمات مصغرة. كلمات عربية للغة APL تلف حزمة nameko.",
+ "entry": "nameko_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "nameko"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "nameko"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-nameko",
+ "package": "nameko"
 }
